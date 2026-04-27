@@ -10,7 +10,10 @@ Regardless of your account role, here are the essential steps to get you started
 3. Enter your username and email address
 4. Enter your desired password and again to verify (Minimum 8 characters, special characters allowed)
 5. Click **Create Account**
+
 Your account will be created with the provided details and you will be automatically logged in.
+
+[[/images/register.png]]
 
 ### Viewing & Searching Events
 Events can be freely browsed regardless of whether logged in or out. Events can be searched by:
