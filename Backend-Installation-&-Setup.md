@@ -1,4 +1,4 @@
-# Installation & Setup
+# Backend Installation & Setup
 This guide provides instructions on how to set up the **Campus Event Manager** development environment and explains our production deployment architecture.
 
 
