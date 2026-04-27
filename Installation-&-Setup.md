@@ -31,7 +31,7 @@ worker-backend/
 ```
 
 
-## Installation & Setup
+## Installation
 ### Prerequisites
 * Node.JS 16+
 * npm or yarn
