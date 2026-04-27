@@ -3,6 +3,8 @@
 
 Welcome to the official documentation for the **Campus Event Manager**. This web-based platform is designed to bridge the gap between student organizations and the student body, providing a seamless way to create, discover, and manage campus events.
 
+[[/images/homepage.png]]
+
 
 ## Project Overview
 The Campus Event Manager has recently advanced from a functional prototype to a fully deployed, production-ready system. By integrating modern cloud-based architecture and AI-driven features, we have created a seamless experience for students to discover activities and for organizations to manage their campus presence in real-time.
