@@ -1,4 +1,3 @@
-# Technical Breakdown
 This page provides an in-depth look at the architecture, data flow, and security protocols of the **Campus Event Manager**. The system has evolved into a full-stack, serverless application integrated with modern cloud services.
 
 ## Backend
