@@ -1,4 +1,3 @@
-# Frontend Hosting
 This short guide allows you to locally host the frontend of **Campus Event Manager** using **Jekyll**.
 
 ## Prerequisites
