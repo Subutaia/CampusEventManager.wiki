@@ -1,4 +1,3 @@
-# User Guides
 The **Campus Event Manager** is a specialized platform designed to bridge the gap between students and campus life. Whether you are looking to discover new activities or are organizing a large-scale event, these guides will help you navigate the system's features.
 
 ## Common Tasks
